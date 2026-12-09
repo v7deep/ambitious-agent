@@ -1,0 +1,55 @@
+{
+  "version": "0.1",
+  "objective": "Reduce end-to-end video rendering latency",
+  "underlying_goal": "Increase throughput without compromising quality",
+  "deliverable": "A tested change and reproducible benchmark report",
+  "assumptions": [
+    "Illustrative values only; replace with a measured baseline before execution"
+  ],
+  "baseline": null,
+  "constraints": [
+    "Same input, output settings, hardware and quality tolerance",
+    "No change to public behavior"
+  ],
+  "scope": {
+    "allowed": [
+      "Profiling",
+      "Reversible implementation changes"
+    ],
+    "excluded": [
+      "Unapproved infrastructure purchases",
+      "Lower output quality"
+    ]
+  },
+  "criteria": [
+    {
+      "id": "quality",
+      "tier": "minimum",
+      "criterion": "Output passes existing regression and integrity checks",
+      "verification": "Run existing regression suite and compare decoded output"
+    },
+    {
+      "id": "latency-min",
+      "tier": "minimum",
+      "criterion": "Median render time improves by at least 25% from measured baseline",
+      "verification": "Repeat identical benchmark before and after, report median and spread"
+    },
+    {
+      "id": "latency-expected",
+      "tier": "expected",
+      "criterion": "Median improves by 50%",
+      "verification": "Same benchmark"
+    },
+    {
+      "id": "latency-stretch",
+      "tier": "stretch",
+      "criterion": "Explore a 90% reduction if feasible",
+      "verification": "Same benchmark and protected quality checks"
+    }
+  ],
+  "budget": "Illustrative: at most three distinct experiments; request approval before additional scope or cost",
+  "stop": [
+    "Minimum gates pass and expected target is achieved",
+    "Three experiments exhausted or a blocker is demonstrated"
+  ]
+}

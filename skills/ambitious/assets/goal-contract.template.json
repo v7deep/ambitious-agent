@@ -1,0 +1,26 @@
+{
+  "version": "0.1",
+  "objective": "Describe the authorized outcome",
+  "underlying_goal": null,
+  "deliverable": "Describe the requested artifact or change",
+  "assumptions": [],
+  "baseline": null,
+  "constraints": [],
+  "scope": {
+    "allowed": [],
+    "excluded": []
+  },
+  "criteria": [
+    {
+      "id": "acceptance-1",
+      "tier": "minimum",
+      "criterion": "Replace with observable acceptance criterion",
+      "verification": "Replace with a reproducible check"
+    }
+  ],
+  "budget": null,
+  "stop": [
+    "All mandatory criteria are verified and the agreed target is met",
+    "Authorized budget is exhausted or progress is blocked"
+  ]
+}
